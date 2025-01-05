@@ -82,15 +82,19 @@ function function_3e4ae1cf64f66600() {
 }
 ```
 
-To decrypt the scripts, you need first to get a dump of the game, then you can use the tool `scripts_decrypt`.
+To decrypt the scripts, you need first to get a dump of the game.
 
-For example to decrypt the directory `gsc_dump` into `gsc_dump_dec` for Black Ops Cold War(cw) using the dumped exe `BlackOpsColdWar.exe`, you can use this command
+### Decrypting while decompiling
+
+The global option `--decrypt-mod [exe]` can be used to decrypt the strings while decompiling.
+
+The command to use the exe to decrypt is
 
 ```pswh
-acts scripts_decrypt BlackOpsColdWar.exe cw gsc_dump gsc_dump_dec
+acts --decrypt-mod BlackOpsColdWar.exe gscd gsc_dump -o gsc_dump_decomp -g
 ```
 
-By decompiling again you will have all the strings decrypted:
+By decompiling again, you will have all the strings decrypted:
 
 ```gsc
 // Namespace emp_debuff
@@ -103,7 +107,17 @@ function function_3e4ae1cf64f66600() {
 }
 ```
 
+### Decrypting before decompiling
 
+The tool `scripts_decrypt` can be used to decrypt a dump before using the decompiler.
+
+For example to decrypt the directory `gsc_dump` into `gsc_dump_dec` for Black Ops Cold War(cw) using the dumped exe `BlackOpsColdWar.exe`, you can use this command
+
+```pswh
+acts scripts_decrypt BlackOpsColdWar.exe cw gsc_dump gsc_dump_dec
+```
+
+By decompiling again, you will have all the strings decrypted.
 
 
 
