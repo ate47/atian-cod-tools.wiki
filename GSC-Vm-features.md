@@ -60,12 +60,14 @@ Except if mentioned, the opcodes are replaced from one version to another.
 - code for varargs, not used
 - usage of gscobj format instead of gscbin
 - remove string encryption (probably an error, the code was there to decrypt them)
+- All the variables are now created at the start of the function
 
 ## 0x8a to 0x8b
 
 - Add strings inside inlined dev block into devblock strings
 - Checksum emit functions
 - Strings encryption
+- OP_RegisterVariable replaced with OP_RegisterMultipleVariables
 
 # Black Ops 6
 
@@ -76,6 +78,7 @@ Except if mentioned, the opcodes are replaced from one version to another.
 - Replace XHashScr algorithm, now using secure hashes
 - Hash IStrings
 - Usage of event_handler instead of callbacks called by the engine.
+- varargs parameter
 
 ## 0x06 to 0x07
 
