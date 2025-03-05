@@ -1,0 +1,100 @@
+This page is about the different changes between the GSC VMs. This is not a full list.
+
+Except if mentioned, the opcodes are replaced from one version to another.
+
+# Black Ops 3
+
+## 0x1B to 0x1C
+
+- Usage of 16 bits opcodes with 8192 limit
+
+# Black Ops 4
+
+## 0x1C to 0x31
+
+- Hash the strings in switches.
+- opcodes limit is now 4096
+- Usage of linked global variables. (OP_GetGlobal instead of OP_GetLevel)
+- Usage of event_handler instead of callbacks called by the engine.
+- waittill is returning a structure instead of using variables.
+- waittilltimeout and waittillmatchtimeout operators.
+- waittillmatch is using a struct instead of a name.
+- array/struct inline init (`[...]` and `{...}`)
+
+## 0x31 to 0x34
+
+- Splitting into two different hashes, XHash(64 bits) and XHashScr(32 bits). The bo3 hashing isn't used any more.
+- Usage of XHash to store the script names.
+- requires implements array in scripts. (unknown usage)
+- childthread calls.
+- animations are now handled by the engine instead of custom operators.
+
+## 0x34 to 0x35
+
+- Strings encryption
+
+## 0x35 to 0x36
+
+- tbd
+
+# Black Ops Cold War
+
+## 0x36 to 0x37
+
+- parameter reference (`*` in param names)
+- endoncallbackparam operator
+- &var operator
+- new iterator style
+- new merge of some operators (example: OP_Inc + OP_EvalLocalVarRef = OP_IncLocalVar)
+
+## 0x37 to 0x38
+
+- Checksum emit functions
+- Reorder header
+
+# Modern Warfare III
+
+## mw22 to 0x8a
+
+- autoexec functions
+- code for varargs, not used
+- usage of gscobj format instead of gscbin
+- remove string encryption (probably an error, the code was there to decrypt them)
+
+## 0x8a to 0x8b
+
+- Add strings inside inlined dev block into devblock strings
+- Checksum emit functions
+- Strings encryption
+
+# Black Ops 6
+
+## 0x8b to 0x06
+
+- remove inline file calls (example: `scripts\engine\system::register`)
+- flat_args operator
+- Replace XHashScr algorithm, now using secure hashes
+- Hash IStrings
+- Usage of event_handler instead of callbacks called by the engine.
+
+## 0x06 to 0x07
+
+- tbd
+
+## 0x07 to 0x0b
+
+- Replace XHashScr algorithm, using of the secure string as a suffix
+
+## 0x0b to 0x0c
+
+- Replace XHashScr algorithm, using the pre 0x07 version
+- Keep opcodes from 0x0b
+
+## 0x0c to 0x10
+
+- new foreach format using getarraykeys instead of iterators.
+
+## 0x10 to 0x11
+
+- better constant values optimiser
+
