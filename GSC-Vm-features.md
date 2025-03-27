@@ -98,8 +98,9 @@ Except if mentioned, the opcodes are replaced from one version to another.
 - Campaign version, use T10Sp XHashScr algorithm
 - Keep opcodes from 0x0b
 
-## 0x0c to 0x10
+## 0x0d to 0x10
 
+- missing 0x0e and 0x0f
 - new foreach format using getarraykeys instead of iterators.
 
 ## 0x10 to 0x11
