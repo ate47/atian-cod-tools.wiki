@@ -86,11 +86,16 @@ Except if mentioned, the opcodes are replaced from one version to another.
 
 ## 0x07 to 0x0b
 
-- Replace XHashScr algorithm, using of the secure string as a suffix
+- Campaign version, use T10Sp XHashScr algorithm
 
 ## 0x0b to 0x0c
 
-- Replace XHashScr algorithm, using the pre 0x07 version
+- Multiplayer version, use T10 XHashScr algorithm
+- Keep opcodes from 0x0b
+
+## 0x0c to 0x0d
+
+- Campaign version, use T10Sp XHashScr algorithm
 - Keep opcodes from 0x0b
 
 ## 0x0c to 0x10
