@@ -107,3 +107,8 @@ Except if mentioned, the opcodes are replaced from one version to another.
 
 - better constant values optimiser
 
+## 0x11 to 0x12
+
+- `utility::array_contains_key` converted to operator `T10_ArrayContainsKey`
+- add operators to eval multiple local variable: `EvalLocalVariableCachedTriple` / `EvalLocalVariableCachedDouble`, double was in t9
+
