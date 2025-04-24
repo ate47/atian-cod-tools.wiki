@@ -1,4 +1,4 @@
-The acts extension format (acef) file format is an internal format for acts, it's a way to provide extension to acts, but it is also used as a storage file.
+The acts extension format (acef) file format is an internal format for acts, it's a way to provide extensions to acts, but it is also used as a storage file.
 
 ## File structure
 
@@ -24,7 +24,7 @@ The flags are described by this table
 Compress information are described in the enum in [compress_utils.hpp](https://github.com/ate47/atian-cod-tools/blob/main/src/acts/tools/utils/compress_utils.hpp#L6). 
 Bits 0-7 bits is the compression algorithm
 Bit 8 bit says the high compression algorithm was used
-Next bits are used by the compression algorithm.
+Next bits are used by the compression algorithms.
 
 
 | Value  | Description                                                                             |
