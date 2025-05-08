@@ -116,3 +116,8 @@ Except if mentioned, the opcodes are replaced from one version to another.
 - `utility::array_contains_key` converted to operator `T10_ArrayContainsKey`
 - add operators to eval multiple local variable: `EvalLocalVariableCachedTriple` / `EvalLocalVariableCachedDouble`, double was in t9
 
+## 0x12 to 0x14
+
+- missing 0x13
+- tbd
+
