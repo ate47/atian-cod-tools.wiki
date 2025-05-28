@@ -42,6 +42,11 @@ Here base configs to use to start
     - `oodle_selkie` - oodle selkie (Only for >bo4 games, [requires the oodle ddl in the deps](https://github.com/ate47/atian-cod-tools/wiki/Fast-Files-Dumper#oodle-formats))
     - `oodle_lzna` - oodle lzna (deprecated by oodle) (Only for >bo4 games, [requires the oodle ddl in the deps](https://github.com/ate47/atian-cod-tools/wiki/Fast-Files-Dumper#oodle-formats))
 - `compression.high` - Try to compress the data as much as possible (might be slower), ignored for _hc compression. values: `true`, `false`, default: `false`
+- `gsc.opModTool` - use mod tool opcodes, default true
+- `gsc.gendbg` - generate script preprocessor file, default false
+- `gsc.dev` - generate script debug file, default false
+- `gsc.noDevCallInline` - do not inline the devcalls into `/# #/`, default false
+- `gsc.devBlockAsComment` - use dev blocks `/# #/` as comment markers, default false
 
 ### Zone assets
 
