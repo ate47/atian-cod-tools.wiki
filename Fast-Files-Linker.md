@@ -29,6 +29,8 @@ Here base configs to use to start
 >compression=zlib      // compression type, by default no compression is used
 ```
 
+All the available are defined here:
+
 - `game` - Target game
 - `name` - Name of the created fast file
 - `compression` - Compression format, needs to be supported by the game, values:
