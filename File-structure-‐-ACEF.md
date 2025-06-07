@@ -51,7 +51,7 @@ After `size of an object` bytes, the object will have `compressed size` bytes of
 
 ## File usage
 
-The object ID is hashed using the [fnv1a](https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function) hash with the 64 bits removed.
+The object ID is hashed using the [fnv1a64](https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function) hash with the 64th bit removed.
 
 Each file is built as an object list, they can be decompressed independently or in one buffer using the `size decompressed` header, the `data offset` object header describe the relative location in the decompressed data.
 
