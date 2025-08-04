@@ -49,6 +49,8 @@ All the available are defined here:
 - `gsc.dev` - generate script debug file, default false
 - `gsc.noDevCallInline` - do not inline the devcalls into `/# #/`, default false
 - `gsc.devBlockAsComment` - use dev blocks `/# #/` as comment markers, default false
+- `gsc.defs` - Defines used by the gsc preprocessor, coma separated `name(=value)?`
+- `lua.defs` - Defines used by the gsc preprocessor, coma separated `name(=value)?`
 
 ### Zone assets
 
