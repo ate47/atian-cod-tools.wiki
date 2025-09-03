@@ -17,12 +17,10 @@ acts fastfile -R
 For example, to dump all the GSC script from the fastfile `zm_zod_patch.ff` of a Black Ops 3 install, the command is:
 
 ```pwsh
-acts -d fastfile -r GscXString "O:\SteamLibrary\steamapps\common\Call of Duty Black Ops III\zone\zm_zod_patch.ff"
+acts -d fastfile -r gsc "O:\SteamLibrary\steamapps\common\Call of Duty Black Ops III\zone\zm_zod_patch.ff"
 ```
 
 ![output](https://github.com/user-attachments/assets/3d541be4-ca91-467c-89b8-0da699c68f01)
-
-2 GSC dumpers are available, GscXString and GscXHash, to know which one to use, it is easy, >bo4 -> xhash, otherwise xstring. Note that the 2017 version of bo4 was using XString and not XHash.
 
 ## Oodle formats
 
