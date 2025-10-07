@@ -39,10 +39,10 @@ All the available are defined here:
     - `zlib_hc` - zlib with high compression
     - `lz4` - lz4
     - `lz4_hc` - lz4 with high compression
-    - `oodle_kraken` - oodle kraken (Only for >bo4 games, [requires the oodle ddl in the deps](https://github.com/ate47/atian-cod-tools/wiki/Fast-Files-Dumper#oodle-formats))
-    - `oodle_mermaid` - oodle mermaid (Only for >bo4 games, [requires the oodle ddl in the deps](https://github.com/ate47/atian-cod-tools/wiki/Fast-Files-Dumper#oodle-formats))
-    - `oodle_selkie` - oodle selkie (Only for >bo4 games, [requires the oodle ddl in the deps](https://github.com/ate47/atian-cod-tools/wiki/Fast-Files-Dumper#oodle-formats))
-    - `oodle_lzna` - oodle lzna (deprecated by oodle) (Only for >bo4 games, [requires the oodle ddl in the deps](https://github.com/ate47/atian-cod-tools/wiki/Fast-Files-Dumper#oodle-formats))
+    - `oodle_kraken` - oodle kraken (Only for >bo4 games, [requires the oodle dll in the deps](https://github.com/ate47/atian-cod-tools/wiki/Fast-Files-Dumper#oodle-formats))
+    - `oodle_mermaid` - oodle mermaid (Only for >bo4 games, [requires the oodle dll in the deps](https://github.com/ate47/atian-cod-tools/wiki/Fast-Files-Dumper#oodle-formats))
+    - `oodle_selkie` - oodle selkie (Only for >bo4 games, [requires the oodle dll in the deps](https://github.com/ate47/atian-cod-tools/wiki/Fast-Files-Dumper#oodle-formats))
+    - `oodle_lzna` - oodle lzna (deprecated by oodle) (Only for >bo4 games, [requires the oodle dll in the deps](https://github.com/ate47/atian-cod-tools/wiki/Fast-Files-Dumper#oodle-formats))
 - `compression.high` - Try to compress the data as much as possible (might be slower), ignored for _hc compression. values: `true`, `false`, default: `false`
 - `gsc.opModTool` - use mod tool opcodes, default true
 - `gsc.gendbg` - generate script preprocessor file, default false
