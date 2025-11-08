@@ -120,4 +120,10 @@ Except if mentioned, the opcodes are replaced from one version to another.
 
 - missing 0x13
 - tbd
+- the opcodes were replaced with new ones during the usage of 0x14
 
+# Black Ops 7
+
+## 0x14
+
+- Same structure and opcodes as Black Ops 6 0x14 revision
