@@ -118,12 +118,24 @@ Except if mentioned, the opcodes are replaced from one version to another.
 
 ## 0x12 to 0x14
 
+### V1
+
 - missing 0x13
 - tbd
-- the opcodes were replaced with new ones during the usage of 0x14
+
+### V2
+
+- new opcodes
 
 # Black Ops 7
 
 ## 0x14
 
+### V2 (beta)
+
 - Same structure and opcodes as Black Ops 6 0x14 revision
+
+### V3
+
+- add `SAT_GetOmnVarHash` opcode and omnvar hash type
+- new opcodes
