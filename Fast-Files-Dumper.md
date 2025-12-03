@@ -28,24 +28,20 @@ Some games after bo3 are using the [Oodle compression](https://www.radgametools.
 
 ## Patch files
 
-Patch (`.fd` or `.fp`) files might be available with the fast file. In order to use get the latest version of the fastfile data, the patch should be loaded using the `-p` option.
+Patch (`.fd` or `.fp`) files might be available with the fast file. To use get the latest version of the fastfile data, the patch should be loaded using the `-p` option.
 
 ## Game dumpers
 
-To use game dependant dumpers, you might need a dump of your exe. To create one I suggest to use [Scylla](https://github.com/NtQuery/Scylla). 
-
-This dump will then be handled by the `-g <exe>` option.
-
-For example, to dump the assets using the Black Ops 3 dump tool, the command is
+To use game dependant dumpers, you might need a dump of your exe. To create one you can use the `game_dump` tool with the path of the game. For example with Black Ops 3
 
 ```pwsh
-acts fastfile -r bo3 -g BlackOps3_dump.exe "O:\SteamLibrary\steamapps\common\Call of Duty Black Ops III\zone\"
+acts game_dump bo3 "O:\SteamLibrary\steamapps\common\Call of Duty Black Ops III\"
 ```
 
-**If the data aren't loaded with the right exe dump, this command will most likely fail. Do not use fast files without their patch or with old exe dump if you don't know what you're doing**
+Then the game dumper can be used. For example, to dump the assets using the Black Ops 3 dump tool, the command is
+
+```pwsh
+acts fastfile -r bo3 "O:\SteamLibrary\steamapps\common\Call of Duty Black Ops III\zone\"
+```
 
 (some assets might not be available to dump)
-
-## Pool container
-
-TODO: To be implemented
