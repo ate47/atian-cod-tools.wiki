@@ -4,16 +4,20 @@ Except if mentioned, the opcodes are replaced from one version to another.
 
 # Black Ops 3
 
+## 0x1A to 0x1B
+
+- Usage of 8 bits opcodes instead of 16 bits opcodes
+
 ## 0x1B to 0x1C
 
-- Usage of 16 bits opcodes with 8192 limit
+- Usage of 16 bits opcodes with a flag used to describe the mod tool `0x4000` opcodes. 8192 limits
 
 # Black Ops 4
 
 ## 0x1C to 0x31
 
 - Hash the strings in switches.
-- opcodes limit is now 4096
+- opcodes limit is now 4096, the mod tool flag is `0x1000`
 - Usage of linked global variables. (OP_GetGlobal instead of OP_GetLevel)
 - Usage of event_handler instead of callbacks called by the engine.
 - waittill is returning a structure instead of using variables.
