@@ -51,6 +51,18 @@ Depending on the file version, the header can then have these fields:
 
 - checksum (32 bits integer)
 
+## Flags
+
+The flags are defining the compilation information
+
+| Value  | Name        | Description                |
+| ------ | ----------- | -------------------------- |
+| 0x0001 | Obfuscated  | obfuscated option was used |
+| 0x0002 | Debug       | debug option was used      |
+| 0x0004 | Client      | This is a client script    |
+
+The 7th bits to 9th (included) are used to describe the compilation platform. See [gsc_opcodes_load.hpp](https://github.com/ate47/atian-cod-tools/blob/main/src/acts/tools/gsc/gsc_opcodes_load.hpp#L99) for a platform list.
+
 ## Information
 
 ### Strings table
