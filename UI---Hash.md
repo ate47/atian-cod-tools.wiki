@@ -1,0 +1,1 @@
+![Hash](img/ui-hash.png)
