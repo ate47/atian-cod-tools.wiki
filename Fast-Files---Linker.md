@@ -1,12 +1,19 @@
 acts contains a fast file linker, on the supported games, it allows linking different kind of assets into a fastfile.
 
+## Supported games and assets
+
+| Game                  | Linker   | Pools      |
+| --------------------- | --------- | ---------- |
+| Black Ops 4           | `bo4`     | `rawfile`, `scriptparsetree`, `scriptparsetreedbg`, `scriptparsetreeforced`, `structuredtable`, `luafile`, `rawstring`, `scriptbundle`, `stringtable`, `image`, `localize`, `ttf`, `bgcache` |
+| Black&nbsp;Ops&nbsp;Cold&nbsp;War    | `cw`     | `rawfile` |
+
 The tool has the name `fastfilelinker`. The syntax is
 
 ```pwsh
 acts fastfilelinker <path/to/file.zone>
 ```
 
-## Zone file
+## Usage
 
 To configure the linker, a .zone file is required. I tried to use the similar syntax as [OpenAssetTools](https://github.com/Laupetin/OpenAssetTools), which is close to the Black Ops 3 mod tool syntax.
 
