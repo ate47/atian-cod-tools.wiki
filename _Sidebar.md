@@ -11,9 +11,9 @@
     - [**Linker**](Fast-Files---Linker)
 - **File Structure**
     - [**ACEF File Structure**](File-structure-‐-ACEF)
-    - [**CDB  Hash Storage**](File-structure-‐-CDB )
-    - [**WNI Hash Storage**](File-structure-‐-WNI)
-    - [**ACTS GSC Debug File**](File-structure-‐-ACEF)
+    - [**CDB  Hash Storage**](File-structure-‐-CDB-Hash-Storage)
+    - [**WNI Hash Storage**](File-structure-‐-WNI-Hash-Storage)
+    - [**ACTS GSC Debug File**](File-structure-‐-ACTS-GSC-Debug-File)
 - **Other Utilities**
     - [**XAsset Dumper**](Other---XAsset-Dumper)
 - **Developer**
