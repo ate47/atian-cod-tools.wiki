@@ -1,7 +1,9 @@
-- [**Atian-Tools**](Home)
+- [**AtianTools**](Home)
     - [**Hash**](Atian-Tools---Hash)
     - [**Install**](Atian-Tools---Install)
     - [**Related Repositories**](Atian-Tools---Related-Repositories)
+- [**Atian Tools UI**]
+    - [**Hash**](UI---Hash)
 - [**Game Script Code (GSC)**](GSC)
     - [**Compiler**](GSC---Compiler)
     - [**Decompiler**](GSC---Decompiler)
