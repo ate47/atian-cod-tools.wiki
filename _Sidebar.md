@@ -1,5 +1,7 @@
-[**Acts Wiki**](Home)
-
+- [**Atian-Tools**](Home)
+    - [**Hash**](Atian-Tools---Hash)
+    - [**Install**](Atian-Tools---Install)
+    - [**Related Repositories**](Atian-Tools---Related-Repositories)
 - [**Game Script Code (GSC)**](GSC)
     - [**Compiler**](GSC---Compiler)
     - [**Decompiler**](GSC---Decompiler)
@@ -16,3 +18,4 @@
     - [**XAsset Dumper**](Other---XAsset-Dumper)
 - **Developer**
     - [**T89 Runtime Errors**](Developer---T89-Runtime-errors)
+
