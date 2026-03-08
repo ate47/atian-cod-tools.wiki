@@ -1,8 +1,4 @@
-## Related pages
-
-- [GSC Compiler](https://github.com/ate47/atian-cod-tools/wiki/GSC-Compiler)
-- [GSC Decompiler](https://github.com/ate47/atian-cod-tools/wiki/GSC-Decompiler)
-- [GSC Virtual Machines](https://github.com/ate47/atian-cod-tools/wiki/GSC-Vm-features)
+The GSC (Game Script Code) language is used by the Call of Duty engines to control gameplay logic, missions, AI, and various in‑game events.
 
 ## Supported games
 
