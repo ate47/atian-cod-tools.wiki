@@ -19,6 +19,6 @@
 - **Other Utilities**
     - [**XAsset Dumper**](Other---XAsset-Dumper)
 - **Developer**
-    - [**Hash algorithms](Developer-Hashes-algorithms)
+    - [**Hash algorithms**](Developer---Hash-algorithms)
     - [**T89 Runtime Errors**](Developer---T89-Runtime-errors)
 
