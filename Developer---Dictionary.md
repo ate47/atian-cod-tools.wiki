@@ -1,0 +1,1 @@
+Dictionary about names used in the Call of Duty community
