@@ -143,3 +143,7 @@ Except if mentioned, the opcodes are replaced from one version to another.
 
 - add `SAT_GetOmnVarHash` opcode and omnvar hash type
 - new opcodes
+
+## 0x14 to 0x16
+
+- use hash for notify
