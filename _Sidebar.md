@@ -1,7 +1,7 @@
 - [**AtianTools**](Home)
     - [**Hash**](Atian-Tools---Hash)
     - [**Install**](Atian-Tools---Install)
-    - [**Develop**](Atian-Tools---Develop)
+    - [**Develop**](Atian‐Tools-‐-Develop)
     - [**Related Repositories**](Atian-Tools---Related-Repositories)
 - **Atian Tools UI**
     - [**Hash**](UI---Hash)
