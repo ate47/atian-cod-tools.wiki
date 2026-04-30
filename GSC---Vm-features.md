@@ -147,3 +147,8 @@ Except if mentioned, the opcodes are replaced from one version to another.
 ## 0x14 to 0x16
 
 - use hash for notify
+
+## 0x16 to 0x18
+
+- optimize `return undefined;` to `return;`
+
