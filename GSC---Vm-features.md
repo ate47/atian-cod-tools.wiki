@@ -152,3 +152,7 @@ Except if mentioned, the opcodes are replaced from one version to another.
 
 - optimize `return undefined;` to `return;`
 
+## 0x18 to 0x19
+
+- endon operator doesn't use static amount of parameters (=can be used with flat_args)
+
