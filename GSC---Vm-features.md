@@ -151,6 +151,7 @@ Except if mentioned, the opcodes are replaced from one version to another.
 ## 0x16 to 0x18
 
 - optimize `return undefined;` to `return;`
+- waittill returns something
 
 ## 0x18 to 0x19
 
