@@ -16,6 +16,7 @@
     - [**ACEF File Structure**](File-structure-‐-ACEF)
     - [**CDB  Hash Storage**](File-structure-‐-CDB-Hash-Storage)
     - [**WNI Hash Storage**](File-structure-‐-WNI-Hash-Storage)
+    - [**ACTS GSC Addon**](File-structure-‐-ACTS-GSC-Addon)
     - [**ACTS GSC Debug File**](File-structure-‐-ACTS-GSC-Debug-File)
 - **Other Utilities**
     - [**XAsset Dumper**](Other---XAsset-Dumper)
