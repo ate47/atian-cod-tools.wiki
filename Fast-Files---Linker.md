@@ -1,12 +1,5 @@
 acts contains a fast file linker, on the supported games, it allows linking different kind of assets into a fastfile.
 
-## Supported games and assets
-
-| Game                  | Linker   | Pools      |
-| --------------------- | --------- | ---------- |
-| Black Ops 4           | `bo4`     | `rawfile`, `scriptparsetree`, `scriptparsetreedbg`, `scriptparsetreeforced`, `structuredtable`, `luafile`, `rawstring`, `scriptbundle`, `stringtable`, `image`, `localize`, `ttf`, `bgcache` |
-| Black&nbsp;Ops&nbsp;Cold&nbsp;War    | `cw`     | `rawfile` |
-
 The tool has the name `fastfilelinker`. The syntax is
 
 ```pwsh
