@@ -24,7 +24,8 @@ The number can then be searched inside an exe dump to find the reason.
 
 **IDA decompilation with the number**
 
-![image](https://github.com/user-attachments/assets/e9bdcc88-9412-4aaa-b04f-a8b0b55a80be)
+![image](https://github.com/user-attachments/assets/07200782-c564-467c-9090-98192f19ef4a)
+
 
 ## Errors list
 
