@@ -8,7 +8,7 @@ The UI tool T8/9 Error or the `errdec/errenc` tools can be used to convert these
 
 **Using the UI**
 
-<img width="1201" height="832" alt="image" src="https://github.com/user-attachments/assets/c7cf54fe-1029-4998-bb93-f66ad1bc596c" />
+![image](https://github.com/user-attachments/assets/c7cf54fe-1029-4998-bb93-f66ad1bc596c)
 
 **Using the CLI**
 
