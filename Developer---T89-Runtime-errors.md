@@ -28,7 +28,7 @@ The number can then be searched inside an exe dump to find the reason.
 
 ## Errors list
 
-The errors from CW and BO4 are using the same ID, I have a list in [ate47/t8-atian-menu](https://github.com/ate47/t8-atian-menu/blob/master/docs/notes/errors.tsv).
+The errors from CW and BO4 are using the same ID, I have a list in [ate47/t8-atian-menu](https://github.com/ate47/atian-cod-tools/blob/main/config/errors_t89.tsv).
 
 ## C++ info
 
