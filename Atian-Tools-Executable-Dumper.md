@@ -6,7 +6,7 @@ This tool allows to dump a packed executable.
 
 ### Using the UI
 
-![Using the UI](https://github.com/user-attachments/assets/cc40e38c-b6d6-4b38-a497-ea151578b64e]
+![Using the UI](https://github.com/user-attachments/assets/cc40e38c-b6d6-4b38-a497-ea151578b64e)
 
 An optional check `Rebuild import table` is available, it might be required with protected game like Black Ops Cold War or after.
 
