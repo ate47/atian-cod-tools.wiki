@@ -158,3 +158,6 @@ Except if mentioned, the opcodes are replaced from one version to another.
 - endon operator doesn't use static amount of parameters (=can be used with flat_args)
 - same opcodes as vm 0x18
 
+## 0x19 to 0x1a
+
+- tbd
