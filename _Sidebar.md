@@ -7,6 +7,7 @@
 - **Atian Tools UI**
     - [**Hash**](UI---Hash)
 - [**Game Script Code (GSC)**](GSC)
+    - [**Syntax**](GSC---Syntax)
     - [**Compiler**](GSC---Compiler)
     - [**Decompiler**](GSC---Decompiler)
     - [**Vm Features**](GSC---Vm-features)
