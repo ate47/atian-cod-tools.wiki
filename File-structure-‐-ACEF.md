@@ -24,7 +24,8 @@ The flags are described by this table
 Compress information are described in the enum in [compress_utils.hpp](https://github.com/ate47/atian-cod-tools/blob/main/src/acts/tools/utils/compress_utils.hpp#L6). 
 Bits 0-7 bits is the compression algorithm
 Bit 8 bit says the high compression algorithm was used
-Next bits are used by the compression algorithms.
+Bit 13 bit says the stored compression algorithm was used
+Other bits are used by the compression algorithms.
 
 
 | Value  | Description                                                                             |
@@ -36,7 +37,10 @@ Next bits are used by the compression algorithms.
 | 0x0004 | [lz4](https://github.com/lz4/lz4)                                                       |
 | 0x0005 | [oodle](https://www.radgametools.com/oodle.htm)                                         |
 | 0x0006 | [zstd](https://github.com/facebook/zstd)                                                |
+| 0x0007 | [zlib gzip](https://github.com/madler/zlib)                                             |
+| 0x0008 | [zlib deflate](https://github.com/madler/zlib)                                          |
 | 0x0100 | High compression                                                                        |
+| 0x2000 | Stored compression                                                                      |
 
 
 After `header size` bytes, the file will contain `number of objects` times these data:
