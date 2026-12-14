@@ -1,1 +1,0 @@
-Fast Files (ff) are compressed archives containing the different assets of the Call of Duty games.
